@@ -2,6 +2,6 @@
 # RPG.io
 - [Механика](https://github.com/nikchernyakov/RPG.io/wiki/Механика)
 - [Мир](-)
-- [Персонаж](-)
+- [Персонаж](https://github.com/nikchernyakov/RPG.io/wiki/Персонаж)
 - [Проблемы](-)
 
