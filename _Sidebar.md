@@ -1,1 +1,1 @@
-- Персонаж
+- [Персонаж](https://github.com/nikchernyakov/RPG.io/wiki/Персонаж)
